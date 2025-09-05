@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+</head>
+<body>
+    <center><h1>JAVASCRIPT</h1></center>
+    
+   <p id="demo"></p>
+   <script>
+    function myFunction(a,b){
+        return a*b;
+    }
+    let c=myFunction(5,4);
+    document.getElementById('demo').innerHTML=c;
+   </script>
+
+   <p id="demo_b"></p>
+   <script>
+    function message(name,course){
+        return "Heloo, " +name+ " !Welcome to " +course+ " course.";
+    }
+    document.getElementById('demo_b').innerHTML=message("Rithi","MERN");
+   </script>
+
+
+<!-- arrow function -->
+   <p id="demo_c"></p>
+<script>
+    myAfunction=(e,f) => e*f;
+    let result=myAfunction(5,4);
+    document.getElementById('demo_c').innerHTML=result;
+</script>
+
+<!-- Javascript Objects -->
+ <!-- Syntax: college ={
+  propertyName1: value,
+  propertyName2:value,
+  } 
+  college.propertyName1-->
+
+  <p id="demo_d"></p>
+  <script>
+    const college = {name: "BIT",students:"10000", address: "sathy"};
+
+    document.getElementById('demo_d').innerHTML = "College name is " + college.name +" .Total students is " + college.students + " Located in " + college.address ;
+  </script>
+
+  <!-- JS Object Literals -->
+
+  <p id="demo_e"></p>
+
+  <script>
+    const person = {};
+
+    // Name and  Property
+    person.name = "Rithi";
+    person.age = 19;
+    person.city = "CBE";
+    person.role = "SDE";
+
+    document.getElementById('demo_e').innerHTML = "Trainer Name is " + person.name + ". From " + person.age +
+
+  </script>
+
+
+<p id ="demo_f"></p>
+<script>
+    const person ={
+        person.fName = ""
+    }
+</script>
+
+
+
+
+
+
+
+
+
+</body>
+</html>
